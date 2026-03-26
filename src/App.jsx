@@ -1,29 +1,35 @@
-import './App.css';
-
-function App() {
+export default function PaginaSemantica() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
+    <div>
+      <header>
+        <h1>Meu Site</h1>
+        <p>Exemplo de tags semânticas com React</p>
       </header>
+
+      <nav>
+        <a href="#">Início</a> | <a href="#">Sobre</a> | <a href="#">Contato</a>
+      </nav>
+
+      <main>
+        <section>
+          <h2>Seção principal</h2>
+          <p>Aqui fica o conteúdo principal da página.</p>
+        </section>
+
+        <article>
+          <h2>Notícia</h2>
+          <p>Este artigo mostra um conteúdo independente.</p>
+        </article>
+
+        <aside>
+          <h3>Informação extra</h3>
+          <p>Esse espaço pode mostrar avisos ou links auxiliares.</p>
+        </aside>
+      </main>
+
+      <footer>
+        <p>Rodapé da página</p>
+      </footer>
     </div>
   );
 }
-
-export default App;
